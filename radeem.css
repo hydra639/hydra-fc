@@ -1,0 +1,186 @@
+/* =====================================
+   HYDRA REDEEM PAGE - PROFESSIONAL CSS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #050505;
+    color: #fff;
+    min-height: 100vh;
+}
+
+/* TOP BAR */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background: rgba(10, 10, 10, 0.95);
+    border-bottom: 1px solid rgba(255, 0, 0, 0.25);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+}
+
+.topbar h1 {
+    color: #ff3030;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.back-btn {
+    text-decoration: none;
+    color: #fff;
+    background: #151515;
+    padding: 10px 18px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    transition: 0.3s ease;
+}
+
+.back-btn:hover {
+    background: #ff2020;
+    border-color: #ff2020;
+    transform: translateY(-2px);
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: min(1200px, 92%);
+    margin: 50px auto;
+}
+
+/* GRID */
+.code-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 28px;
+}
+
+/* CARD */
+.code-card {
+    background: linear-gradient(180deg, #111, #090909);
+    border: 1px solid #1f1f1f;
+    border-radius: 24px;
+    padding: 26px;
+    position: relative;
+    overflow: hidden;
+    transition: 0.35s ease;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+}
+
+.code-card::before {
+    content: "";
+    position: absolute;
+    top: -60px;
+    right: -60px;
+    width: 140px;
+    height: 140px;
+    background: radial-gradient(circle, rgba(255, 0, 0, 0.25), transparent 70%);
+    filter: blur(8px);
+}
+
+.code-card:hover {
+    transform: translateY(-8px);
+    border-color: #ff3030;
+    box-shadow: 0 0 28px rgba(255, 0, 0, 0.35);
+}
+
+/* HEADER */
+.code-header {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 18px;
+}
+
+.status {
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: rgba(255, 0, 0, 0.15);
+    border: 1px solid rgba(255, 0, 0, 0.3);
+    color: #ff6b6b;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* CODE */
+.code-card h2 {
+    font-size: 30px;
+    color: #fff;
+    margin-bottom: 12px;
+    word-break: break-word;
+}
+
+.code-card p {
+    color: #c8c8c8;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+/* BUTTON */
+.copy-btn {
+    width: 100%;
+    padding: 14px 18px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #ff1a1a, #990000);
+    color: #fff;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.copy-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(255, 0, 0, 0.35);
+}
+
+/* EMPTY / LOADING */
+.code-grid p {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 40px;
+    background: #111;
+    border: 1px solid #222;
+    border-radius: 22px;
+    color: #aaa;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    .topbar {
+        flex-direction: column;
+        gap: 12px;
+        padding: 16px 5%;
+        text-align: center;
+    }
+
+    .topbar h1 {
+        font-size: 22px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 35px auto;
+    }
+
+    .code-card {
+        padding: 22px;
+    }
+
+    .code-card h2 {
+        font-size: 24px;
+    }
+}

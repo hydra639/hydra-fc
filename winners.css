@@ -1,0 +1,135 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#050505;
+    color:white;
+    min-height:100vh;
+}
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:#0b0b0b;
+    border-bottom:1px solid rgba(255,0,0,.3);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    color:#ff3030;
+    font-size:24px;
+    font-weight:800;
+}
+
+.back-btn{
+    text-decoration:none;
+    color:white;
+    background:#151515;
+    padding:10px 18px;
+    border-radius:10px;
+    border:1px solid #333;
+    transition:.3s;
+}
+
+.back-btn:hover{
+    background:#ff2020;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px 60px;
+    background:linear-gradient(135deg,#2b0000,#0a0a0a);
+}
+
+.hero h1{
+    font-size:52px;
+    margin-bottom:12px;
+    text-shadow:0 0 18px rgba(255,0,0,.6);
+}
+
+.hero p{
+    color:#d0d0d0;
+}
+
+.container{
+    width:min(1200px,92%);
+    margin:50px auto;
+}
+
+.table-wrapper{
+    background:#111;
+    border:1px solid #222;
+    border-radius:22px;
+    overflow:hidden;
+    box-shadow:0 0 25px rgba(255,0,0,.12);
+}
+
+.winner-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.winner-table thead{
+    background:linear-gradient(135deg,#ff1a1a,#990000);
+}
+
+.winner-table th{
+    padding:18px;
+    text-align:left;
+    font-size:15px;
+    font-weight:700;
+    letter-spacing:.5px;
+}
+
+.winner-table td{
+    padding:16px 18px;
+    border-bottom:1px solid #222;
+    color:#e5e5e5;
+}
+
+.winner-table tbody tr{
+    transition:.3s;
+}
+
+.winner-table tbody tr:hover{
+    background:#1a1a1a;
+}
+
+.loading{
+    text-align:center;
+    padding:30px;
+    color:#aaa;
+}
+
+.position{
+    font-weight:700;
+    color:#ffcc00;
+}
+
+@media(max-width:768px){
+
+    .topbar{
+        padding:16px 5%;
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .hero h1{
+        font-size:34px;
+    }
+
+    .winner-table th,
+    .winner-table td{
+        padding:12px;
+        font-size:13px;
+    }
+
+}

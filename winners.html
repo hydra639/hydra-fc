@@ -1,0 +1,88 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HYDRA | Tournament Winners</title>
+
+    <link rel="stylesheet" href="winners.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="topbar">
+
+        <a href="index.html" class="back-btn">⬅ Dashboard</a>
+
+        <div class="logo">
+            🏆 HYDRA ESPORTS
+        </div>
+
+    </header>
+
+
+
+    <section class="hero">
+
+        <h1>🏆 TOURNAMENT WINNERS</h1>
+
+        <p>
+            Official HYDRA FC Mobile Championship Results
+        </p>
+
+    </section>
+
+
+
+
+    <main class="container">
+
+        <div class="table-wrapper">
+
+            <table class="winner-table">
+
+                <thead>
+
+                    <tr>
+                        <th>POSITION</th>
+                        <th>PLAYER NAME</th>
+                        <th>TEAM</th>
+                        <th>TOURNAMENT</th>
+                    </tr>
+
+                </thead>
+
+
+
+                <tbody id="winnerTableBody">
+
+                    <tr>
+                        <td colspan="4" class="loading">
+                            ⏳ Loading Winners...
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+
+
+
+    <script type="module" src="winners.js"></script>
+
+</body>
+
+</html>
+```

@@ -1,0 +1,256 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HYDRA Admin Panel</title>
+
+    <link rel="stylesheet" href="admin.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+
+    <aside class="sidebar">
+
+        <div class="brand">
+
+            <h2>🔥 HYDRA</h2>
+
+            <p>ADMIN PANEL</p>
+
+        </div>
+
+
+
+        <nav>
+
+            <a href="#dashboard">📊 Dashboard</a>
+            <a href="#users">👥 Users</a>
+            <a href="#redeem">🎁 Redeem</a>
+            <a href="#tots">🔥 TOTS</a>
+            <a href="#winners">🏆 Winners</a>
+            <a href="index.html">⬅ Back Website</a>
+
+        </nav>
+
+    </aside>
+
+
+
+
+    <main class="main-content">
+
+
+
+        <header class="topbar">
+
+            <h1>HYDRA Tournament Management</h1>
+
+            <button class="logout-btn">Logout</button>
+
+        </header>
+
+
+
+
+        <section id="dashboard" class="section">
+
+            <h2>📊 Dashboard Overview</h2>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <h3 id="userCount">0</h3>
+                    <p>Registered Users</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="redeemCount">0</h3>
+                    <p>Redeem Codes</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="totsCount">0</h3>
+                    <p>TOTS Players</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="winnerCount">0</h3>
+                    <p>Winners</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+
+        <section id="users" class="section">
+
+            <h2>👥 Registered Users</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Mobile</th>
+                            <th>UID</th>
+                            <th>IGN</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="userTable">
+                        <tr>
+                            <td colspan="5">Loading...</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+
+
+        <section id="redeem" class="section">
+
+            <h2>🎁 Redeem Management</h2>
+
+            <div class="form-grid">
+
+                <input type="text" id="redeemCode" placeholder="Redeem Code">
+
+                <input type="text" id="redeemReward" placeholder="Reward Description">
+
+                <select id="redeemStatus">
+                    <option value="ACTIVE">ACTIVE</option>
+                    <option value="NEW">NEW</option>
+                    <option value="HOT">HOT</option>
+                </select>
+
+                <button id="addRedeemBtn">Add Redeem Code</button>
+
+            </div>
+
+        </section>
+
+
+
+
+        <section id="tots" class="section">
+
+            <h2>🔥 TOTS Management</h2>
+
+            <div class="form-grid">
+
+                <input type="text" id="playerName" placeholder="Player Name">
+
+                <input type="number" id="rating" placeholder="Rating">
+
+                <input type="text" id="position" placeholder="Position">
+
+                <input type="file" id="playerImage" accept="image/*">
+
+                <button id="uploadTots">Upload TOTS Player</button>
+
+            </div>
+
+        </section>
+
+
+
+
+        <section id="winners" class="section">
+
+            <h2>🏆 Winner Management</h2>
+
+            <div class="form-grid">
+
+                <input type="text" id="winnerPosition" placeholder="Position (1st / 2nd / 3rd)">
+
+                <input type="text" id="winnerPlayer" placeholder="Player Name">
+
+                <input type="text" id="winnerTeam" placeholder="Team Name">
+
+                <input type="text" id="winnerTournament" placeholder="Tournament Name">
+
+                <button id="addWinnerBtn">Add Winner</button>
+
+            </div>
+
+        </section>
+<!-- REGISTRATION CONTROL -->
+<section class="section">
+  <h2>🛑 Registration Control</h2>
+
+  <button id="toggleRegistrationBtn">
+    Toggle Registration
+  </button>
+
+  <p id="registrationStatus">Checking status...</p>
+</section>
+
+
+<!-- PAYMENT SETTINGS -->
+<section class="section">
+  <h2>💳 Payment Settings</h2>
+
+  <div class="form-grid">
+    <input type="text" id="upiId" placeholder="UPI ID">
+    <input type="text" id="paymentPhone" placeholder="Phone Number">
+    <button id="savePaymentBtn">Save Payment Details</button>
+  </div>
+</section>
+
+
+<!-- PAYMENT VERIFICATION -->
+<section class="section">
+  <h2>✅ Payment Verification</h2>
+
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Player</th>
+          <th>UID</th>
+          <th>Reference</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody id="paymentTable">
+        <tr>
+          <td colspan="5">Loading...</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+    </main>
+
+
+
+
+    <script type="module" src="admin.js"></script>
+
+</body>
+
+</html>
+```

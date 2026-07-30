@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HYDRA ARENA | Login</title>
+  <link rel="stylesheet" href="login.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+
+  <div class="container">
+<body>
+    <!-- L<EFT SIDE -->
+    <div class="left-panel">
+      <div class="overlay">
+        <div class="brand">
+          <h1>HYDRA</h1>
+          <h2>TAMIL FC COMMUNITY, MORE THEN A LEAGUE</h2>
+          <p>
+            Professional esports tournament platform for
+            FC Mobile, BGMI and free fire , E-FOOTBALL
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right-panel">
+
+      <div class="login-card">
+
+        <div class="title">
+          <h2>HYDRA Login</h2>
+          <p>Admin password or user Google login</p>
+        </div>
+
+        <!-- ADMIN LOGIN -->
+        <form id="adminForm">
+
+          <div class="input-group">
+            <label>Admin Password</label>
+            <input type="password"
+                   id="adminPassword"
+                   placeholder="Enter admin password"
+                   required>
+          </div>
+
+          <button type="submit" class="login-btn">
+            ADMIN LOGIN
+          </button>
+
+        </form>
+
+        <div class="divider">
+          <span>USER ACCESS</span>
+        </div>
+
+        <!-- USER GOOGLE LOGIN -->
+        <button type="button" class="google-btn" id="googleBtn">
+          <img src="https://www.svgrepo.com/show/475656/google-color.svg" alt="Google">
+          Continue with Google
+        </button>
+
+        <p class="note">
+          Users can access tournaments using Google account only.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script src="login.js"></script>
+<script type="module" src="firebase.js"></script>
+</body>
+</html>

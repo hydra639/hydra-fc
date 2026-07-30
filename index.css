@@ -1,0 +1,176 @@
+/* ====================================
+   HYDRA ESPORTS DASHBOARD CSS
+==================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#050505;
+    color:white;
+    min-height:100vh;
+}
+
+/* HERO SECTION */
+.hero{
+    width:100%;
+    text-align:center;
+    padding:80px 20px;
+    background:linear-gradient(135deg,#ff0000,#2b0000);
+    box-shadow:0 0 30px rgba(255,0,0,.7);
+}
+
+.hero h1{
+    font-size:52px;
+    font-weight:800;
+    letter-spacing:2px;
+    margin-bottom:10px;
+    text-shadow:0 0 15px rgba(0,0,0,.6);
+}
+
+.hero p{
+    font-size:18px;
+    color:#f0f0f0;
+}
+
+/* DASHBOARD SECTION */
+.dashboard{
+    width:90%;
+    max-width:1200px;
+    margin:60px auto;
+}
+
+.dashboard h2{
+    text-align:center;
+    font-size:34px;
+    color:#ff2b2b;
+    margin-bottom:40px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+/* GRID */
+.dashboard-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+/* CARD */
+.card{
+    background:#121212;
+    border:1px solid #222;
+    border-radius:22px;
+    padding:35px 25px;
+    text-align:center;
+    text-decoration:none;
+    color:white;
+    transition:.35s ease;
+    position:relative;
+    overflow:hidden;
+    box-shadow:0 0 15px rgba(255,255,255,.03);
+}
+
+/* RED GLOW EFFECT */
+.card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:100%;
+    height:100%;
+    background:linear-gradient(90deg,transparent,rgba(255,0,0,.15),transparent);
+    transition:.5s;
+}
+
+.card:hover::before{
+    left:100%;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.04);
+    border-color:#ff2020;
+    box-shadow:0 0 30px rgba(255,0,0,.5);
+}
+
+/* ICON */
+.icon{
+    font-size:58px;
+    margin-bottom:20px;
+    display:block;
+}
+
+/* CARD TITLE */
+.card h3{
+    font-size:24px;
+    margin-bottom:12px;
+    color:#ff2020;
+}
+
+/* CARD TEXT */
+.card p{
+    font-size:14px;
+    color:#d0d0d0;
+    line-height:1.7;
+}
+
+/* ADMIN SPECIAL CARD */
+.admin-card{
+    background:linear-gradient(135deg,#220000,#111111);
+    border:1px solid #ff0000;
+}
+
+.admin-card h3{
+    color:#ff4d4d;
+}
+
+/* FOOTER */
+footer{
+    width:100%;
+    text-align:center;
+    padding:25px 20px;
+    margin-top:50px;
+    border-top:1px solid #222;
+    color:#888;
+    font-size:14px;
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width:768px){
+
+    .hero{
+        padding:60px 15px;
+    }
+
+    .hero h1{
+        font-size:38px;
+    }
+
+    .hero p{
+        font-size:15px;
+    }
+
+    .dashboard{
+        width:95%;
+    }
+
+    .dashboard h2{
+        font-size:26px;
+    }
+
+    .dashboard-grid{
+        grid-template-columns:1fr;
+    }
+
+    .card{
+        padding:30px 20px;
+    }
+
+    .icon{
+        font-size:48px;
+    }
+}
